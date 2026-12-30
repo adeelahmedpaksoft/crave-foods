@@ -1,0 +1,29 @@
+{
+  "name": "crave-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "reset-admin": "node scripts/resetAdmin.js",
+    "export-fallback": "node scripts/exportFallback.js",
+    "test": "node --test --test-force-exit"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.14.1",
+    "multer": "^2.5.0",
+    "sharp": "^0.35.6"
+  }
+}
